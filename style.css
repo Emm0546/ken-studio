@@ -108,7 +108,6 @@ header {
     linear-gradient(135deg, #f1eee7 0%, #eae4d9 100%);
 }
 
-
 .hero-label {
   font-size: 12px;
   letter-spacing: 2px;
@@ -303,7 +302,6 @@ header {
   grid-template-columns: repeat(2, 1fr);
   gap: 30px;
 }
-
 
 .work-image-one {
   background-color: #38352f;
@@ -526,7 +524,8 @@ header {
 
   .about-values {
     gap: 20px;
-  }}
+  }
+}
 
 /* MOBILE PHONES */
 
@@ -791,12 +790,6 @@ h3,
   transform: scale(1.05);
 }
 
-/* Phone screenshot: show it whole, centred, on the coloured background */
-.work-image-two img {
-  object-fit: contain;
-  padding: 24px 0;
-}
-
 /* dark fade so the label stays readable on bright photos */
 .work-image::after {
   content: "";
@@ -837,7 +830,9 @@ h3,
   letter-spacing: 1px;
   color: #171717;
   cursor: pointer;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 .lang-toggle:hover {
